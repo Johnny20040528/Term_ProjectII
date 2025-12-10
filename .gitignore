@@ -1,0 +1,11 @@
+# 1. 首先：忽略所有檔案
+*
+
+# 2. 但是：遇到資料夾要進去檢查 (不然子目錄裡的 .py 會被無視)
+!*/
+
+# 3. 例外：保留所有 Python 程式碼
+!*.py
+!requirements.txt
+!README.md
+!.gitignore
